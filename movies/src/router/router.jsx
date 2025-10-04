@@ -1,0 +1,16 @@
+import { createBrowserRouter } from "react-router-dom"
+import Search from "../pages/MovieDetails/Search/Search"
+
+import MovieDetails from "../pages/MovieDetails/MovieDetails"
+
+export const router = createBrowserRouter
+    ([{
+        path: "/",
+        element: <Search />
+    },
+    {
+        path: "movie/:id",
+        element: <MovieDetails />
+    }])
+
+
